@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+service-account.json
+*credentials*.json
+*service-account*.json
+*service_account*.json
+*.pem
+*.p12
+*.key
+output/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+logs/
